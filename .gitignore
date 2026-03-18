@@ -1,0 +1,57 @@
+# fhfhfh .gitignore
+# Based on memoignore patterns - only necessary files for installation
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+MANIFEST
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Project-specific exclusions
+.memo/
+gpu_info.py
+get-global-cli.py
+
+# Development artifacts
+*.backup
+run_test.ps1
+test_complex_command.ps1

@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fhfhfh"
+version = "1.0.0"
+description = "A CLI tool for managing and quickly accessing frequently used commands"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.7"
+authors = [
+    {name = "fhfhfh Project"}
+]
+keywords = ["cli", "command", "management", "productivity", "terminal"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Utilities",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+]
+dependencies = [
+    "questionary>=1.10.0",
+    "colorama>=0.4.4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=6.0",
+    "pytest-cov>=2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/fhfhfh/fhfhfh"
+Repository = "https://github.com/fhfhfh/fhfhfh.git"
+Issues = "https://github.com/fhfhfh/fhfhfh/issues"
+
+[project.scripts]
+fhfhfh = "fhfhfh.cli:main"
+fh = "fhfhfh.cli:main"
+
+# For pipx run support
+[project.entry-points."pipx.run"]
+fhfhfh = "fhfhfh.cli:main"

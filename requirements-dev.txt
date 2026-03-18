@@ -1,0 +1,15 @@
+# Development and Testing Dependencies
+# Install with: pip install -r requirements-dev.txt
+
+# Runtime Dependencies
+-r requirements.txt
+
+# Testing
+pytest>=6.0          # Testing framework
+pytest-cov>=2.0      # Test coverage reporting
+pytest-mock>=3.0     # Mocking support for pytest
+
+# Code Quality (optional development tools)
+# flake8>=3.8        # Linting
+# black>=21.0        # Code formatting
+# mypy>=0.800        # Type checking

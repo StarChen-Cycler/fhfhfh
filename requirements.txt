@@ -1,0 +1,8 @@
+# Runtime Dependencies
+questionary>=1.10.0  # Interactive prompts and terminal UI
+colorama>=0.4.4      # Cross-platform terminal colors
+
+# Development Dependencies (optional)
+# Install with: pip install -r requirements-dev.txt
+# pytest>=6.0        # Testing framework
+# pytest-cov>=2.0    # Test coverage reporting
